@@ -1,4 +1,4 @@
-**By:** (Pransh Patwa)
+**By:** Pransh Patwa
 
 ## Introduction
 
