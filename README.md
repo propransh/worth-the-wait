@@ -1,4 +1,4 @@
-**By:** (Pransh Patwaxxxxxxxxx)
+**By:** (Pransh Patwa)
 
 ## Introduction
 
